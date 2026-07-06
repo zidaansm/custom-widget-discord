@@ -1,8 +1,4 @@
-# Panduan Setup Discord Widgets v2 (Social SDK)
 
-> ⚠️ **Catatan Keamanan:** Jangan pernah commit bot token, application ID, atau user ID asli ke repository publik. Semua contoh di bawah menggunakan placeholder — ganti sesuai kebutuhanmu sendiri, dan **jangan** paste token asli ke file ini.
-
----
 
 ## Langkah 1 — Menyiapkan Application di Developer Portal
 
@@ -180,8 +176,3 @@ curl -X PATCH "https://discord.com/api/v9/applications/YOUR_APPLICATION_ID/users
 
 ---
 
-## Tips Keamanan Tambahan
-
-- Simpan token dan ID sensitif di file `.env`, dan pastikan `.env` masuk `.gitignore` sebelum commit pertama.
-- Kalau tidak sengaja push token ke GitHub, **reset token secepatnya** di Developer Portal — jangan cuma hapus commit-nya, karena history git tetap menyimpan jejaknya kalau sudah ke-push.
-- Untuk repo publik, pertimbangkan pakai GitHub Secret Scanning / push protection biar ke-notice otomatis kalau ada kredensial ke-commit.
