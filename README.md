@@ -151,14 +151,7 @@ Sekarang kirim request untuk "menerbitkan" identity tersebut.
 2. Jalankan perintah berikut — ganti `YOUR_APPLICATION_ID`, `YOUR_USER_ID`, `YOUR_BOT_TOKEN`, dan `YOUR_JSON_STRING` dengan milikmu sendiri (idealnya lewat environment variable, bukan hardcode):
 
 ```powershell
-Invoke-RestMethod -Uri "https://discord.com/api/v9/applications/YOUR_APPLICATION_ID/users/YOUR_USER_ID/identities/0/profile" `
-  -Method PATCH `
-  -Headers @{
-    "Content-Type" = "application/json";
-    "Authorization" = "Bot YOUR_BOT_TOKEN";
-    "User-Agent" = "DiscordBot (https://github.com/discord/discord-api-docs, 1.0.0)"
-  } `
-  -Body 'YOUR_JSON_STRING'
+Invoke-RestMethod -Method PATCH -Headers @{"Content-Type"="application/json"; "Authorization"="Bot BOT_ID";"User-Agent"="DiscordBot (https://github.com/discord/discord-api-docs, 1.0.0)"} -Uri https://discord.com/api/v9/applications/APPLICATION_ID/users/USER_ID/identities/0/profile -Body '{"username": "notyourjayden", "data": {"dynamic": [{"type": 2, "name": "progressbar", "value": 50}, {"type": 2, "name": "progressmax", "value": 100}]}}'
 ```
 
 **Kalau kamu pakai Linux/MacOS:**
